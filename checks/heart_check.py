@@ -5,10 +5,12 @@ Three groups, each tied to a principle in principles.md:
   stock    phrases that read as written by a model or a template, not by you (principle 3)
   promise  offers of your time or outcomes you may not have made (principle 10), and lines that
            position your own motives (principle 12)
+  ask      a plan or need that uses someone else's home, time or help, stated as settled and not asked
+           (principle 14, others first; principle 9, hold plans humbly)
   heart    first-person feelings, prayers and memories: fine when true, to confirm each time (principle 11)
 
 Usage: heart_check.py DRAFT.txt [--extra my_phrases.txt]
-Exit 1 when a stock or promise phrase is found. Heart claims are printed and never change the exit code:
+Exit 1 when a stock, promise or ask phrase is found. Heart claims are printed and never change the exit code:
 only you know whether they are true. A phrase list cannot read a heart; this is a prompt to reread, no more.
 """
 import argparse
@@ -30,6 +32,13 @@ PROMISE = [
     r"i'?d rather [^.]{0,60}\bthan\b", r"i don'?t want to (build|duplicate|step on|reinvent)",
     r"i'?ve been thinking about how (i can|to) (help|serve)",
 ]
+ASK = [
+    r"\bi(?:'|\u2019)?(?:d|ll)\s+be\s+(?:working|staying|crashing|sleeping|arriving|coming over|dropping by)\b",
+    r"\bi\s+(?:will|would)\s+be\s+(?:working|staying|crashing|sleeping|arriving)\b",
+    r"\bi(?:'|\u2019)?m\s+(?:going to|gonna)\s+(?:stay|crash|sleep|work)\s+(?:at|from|in)\s+your\b",
+    r"\bi\s+need\s+you\s+to\b", r"\byou(?:'|\u2019)?ll\s+need\s+to\b", r"\bplease\s+make\s+sure\b",
+    r"\b(?:working|staying|sleeping)\b[^.?\n]{0,40}\bfrom\s+your\s+(?:place|house|home|office)\b(?![^.\n]*\?)",
+]
 HEART = [
     r"\bi'?m (so |really |very |truly )?(excited|passionate|honou?red|blessed|humbled|moved|touched)\b",
     r"\bi'?ve been (reflecting|praying|thinking a lot)\b", r"\bpraying for (you|your)\b",
@@ -47,6 +56,7 @@ def compile_group(patterns):
 def find(text, extra=()):
     """Return a list of (group, phrase, context)."""
     groups = [("stock", compile_group(STOCK + list(extra))), ("promise", compile_group(PROMISE)),
+              ("ask", compile_group(ASK)),
               ("heart", compile_group(HEART))]
     out = []
     for name, rx in groups:

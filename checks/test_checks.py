@@ -27,6 +27,12 @@ class Heart(unittest.TestCase):
         hits = hc.find("I'm really excited about the mission.")
         self.assertEqual([h[0] for h in hits], ["heart"])
 
+    def test_declared_need_on_a_host(self):
+        self.assertIn("ask", groups("I'd be working remotely on Monday, from your place or wherever there's wifi."))
+
+    def test_need_asked_as_a_question_passes(self):
+        self.assertEqual(groups("I'd need to be working remotely on Monday, so would there be a place I could work?"), [])
+
     def test_plain_ask_passes(self):
         self.assertEqual(groups("How do students get matched with a mentor right now?"), [])
 

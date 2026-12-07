@@ -50,6 +50,9 @@ Numbers refer to `principles.md`.
 - **A date stated as certain that depends on unfinished work** (9).
 - **A promise of the owner's time, or of an outcome, that the owner did not make** (10).
 - **Self-praise or self-positioning** (12), and **any mention of the owner's giving or good deeds** (13).
+- **A plan or need stated as settled when it uses someone else's home, time or help** (14, 9): "I'd be
+  working from your place", "I'll stay Sunday", "I need you to". Ask it as a question that leaves room for
+  no: "would there be a place I could work?"
 - **Flattery the owner cannot stand behind** (8).
 - **Heat** (4, 5): sarcasm, blame, all capitals, "as I said". Soften the tone, keep the truth.
 - **A person's faults described to a third party** (6), or church concerns aired in public (19).
