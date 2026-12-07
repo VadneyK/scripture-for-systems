@@ -1,0 +1,13 @@
+{
+  "_note": "Example hook registrations for Claude Code. Merge into ~/.claude/settings.json and fix the paths. Back up your settings first.",
+  "hooks": {
+    "PreToolUse": [
+      {"matcher": "Bash", "hooks": [
+        {"type": "command", "command": "python3 ~/scripture-for-systems/hooks/ship_guard.py"}
+      ]},
+      {"matcher": "mcp__.*", "hooks": [
+        {"type": "command", "command": "python3 ~/scripture-for-systems/hooks/send_gate.py"}
+      ]}
+    ]
+  }
+}
