@@ -104,5 +104,5 @@ Details are in [SOURCES.md](SOURCES.md). Scripture is cited by reference only; n
 
 ## Feedback
 
-Please [open an issue](https://github.com/VadneyK/scripture-for-systems/issues): a verse used out of
+Please [open an issue](https://github.com/open-scripture-systems/scripture-for-systems/issues): a verse used out of
 context, a rule that is missing or wrong, a check that misfired, or a question.
