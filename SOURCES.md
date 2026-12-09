@@ -6,9 +6,9 @@ rules and adds the pages that explain them.
 
 | File | Source | Changed here |
 |---|---|---|
-| `principles/principles.md` | https://github.com/VadneyK/truth-in-love | unchanged |
-| `prompts/check-draft.md`, `prompts/money-pause.md` | https://github.com/VadneyK/truth-in-love | unchanged |
-| `checks/heart_check.py`, `checks/reader_check.py`, `checks/test_checks.py` | https://github.com/VadneyK/truth-in-love (`scripts/`) | one path in a comment |
+| `principles/principles.md` | https://github.com/open-scripture-systems/truth-in-love | unchanged |
+| `prompts/check-draft.md`, `prompts/money-pause.md` | https://github.com/open-scripture-systems/truth-in-love | unchanged |
+| `checks/heart_check.py`, `checks/reader_check.py`, `checks/test_checks.py` | https://github.com/open-scripture-systems/truth-in-love (`scripts/`) | one path in a comment |
 | `hooks/ship_guard.py` | https://github.com/VadneyK/steward-hub (`hooks/ship-guard.py`) | unchanged |
 | `coordination/lock.py` | https://github.com/VadneyK/steward-hub (`tools/lock.py`) | unchanged |
 | `coordination/STEWARDSHIP-RULES.md` | https://github.com/VadneyK/steward-hub (`template/docs/RULES.md`) | unchanged; it names other files of that kit |
